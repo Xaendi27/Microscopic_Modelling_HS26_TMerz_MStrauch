@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Szenario 1: Basisszenario, Abendspitze (ASP 17-18 Uhr, NPVM 2023)
+     Simulationszeit 0-3600 s = Spitzenstunde, danach 900 s Auslaufzeit, damit alle Fahrzeuge das Netz verlassen.
+     Starten aus diesem Ordner:  sumo -c Configuration.sumocfg   (oder sumo-gui) -->
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="Network.net.xml"/>
+        <!-- Fahrzeugtypen zuerst, dann die kalibrierte Nachfrage (routeSampler) -->
+        <route-files value="../../demand_model_data/researched_data/vehicle_type_distribution/vtypes.add.xml,../../demand_model_data/researched_data/demand_data/demand_pw.rou.xml,../../demand_model_data/researched_data/demand_data/demand_lw.rou.xml"/>
+        <additional-files value="AdditionalFiles.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="4500"/>
+        <step-length value="0.5"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="300"/>
+        <ignore-route-errors value="true"/>
+    </processing>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+    <output>
+        <summary-output value="../../simulation_output/scenario_1_summary.xml"/>
+        <tripinfo-output value="../../simulation_output/scenario_1_tripinfo.xml"/>
+        <statistic-output value="../../simulation_output/scenario_1_statistics.xml"/>
+    </output>
+
+    <report>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</configuration>

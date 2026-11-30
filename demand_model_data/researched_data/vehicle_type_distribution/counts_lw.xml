@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Zaehlwerte Lastwagen [Fz/h] = Total x LW-Anteil (gerundet)
+     Quelle: Zaehlstellen_Kalibrierung_2.xlsx (ASP, NPVM 2023), Zeitraum 1 h.
+     Verwendung: routeSampler.py -d zaehlungen_lw.xml -->
+<data>
+    <interval id="ASP" begin="0" end="3600">
+        <edge id="473163787" entered="56"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="62"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="6"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="10"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="6"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="8"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="19"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="24"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="22"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="15"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="4"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="7"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="6"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="8"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="4"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="6"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="17"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="18"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="18"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="20"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="3"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="4"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="3"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="5"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="2"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="1"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="1"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="1"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="69"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="67"/>  <!-- A23 Autobahn, hinaus -->
+    </interval>
+</data>

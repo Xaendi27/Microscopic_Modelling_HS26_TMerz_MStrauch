@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-30 17:05:24.622942 by Eclipse SUMO routeSampler.py v1_27_1+0000-7717f2379d9
+<configuration>
+    <route-files value="demand_model_data\researched_data\demand_data\possibilities.rou.xml"/>
+    <edgedata-files value="demand_model_data\researched_data\vehicle_type_distribution\counts_pw.xml"/>
+    <output-file value="demand_model_data\researched_data\vehicle_type_distribution\demand_pw.rou.xml"/>
+    <mismatch-output value="mismatch_pw.xml"/>
+    <prefix value="pw"/>
+    <attributes value="type=&quot;pw&quot;"/>
+    <optimize value="full"/>
+</configuration>
+-->
+
+<data>
+    <interval id="deficit" begin="0.0" end="3600.0">
+        <edge id="473163787" measuredCount="2087" deficit="2" GEH="0.04"/>
+        <edge id="235004422" measuredCount="2492" deficit="0" GEH="0.00"/>
+        <edge id="659364980" measuredCount="315" deficit="0" GEH="0.00"/>
+        <edge id="546687982" measuredCount="440" deficit="0" GEH="0.00"/>
+        <edge id="135109991#1" measuredCount="112" deficit="0" GEH="0.00"/>
+        <edge id="-135109991#1" measuredCount="139" deficit="0" GEH="0.00"/>
+        <edge id="97427284#2" measuredCount="241" deficit="0" GEH="0.00"/>
+        <edge id="-97427284#2" measuredCount="294" deficit="0" GEH="0.00"/>
+        <edge id="1159214973" measuredCount="256" deficit="0" GEH="0.00"/>
+        <edge id="546687983" measuredCount="234" deficit="0" GEH="0.00"/>
+        <edge id="-10057610#1" measuredCount="114" deficit="0" GEH="0.00"/>
+        <edge id="10057610#1" measuredCount="170" deficit="0" GEH="0.00"/>
+        <edge id="33100564" measuredCount="509" deficit="0" GEH="0.00"/>
+        <edge id="-33100564" measuredCount="765" deficit="0" GEH="0.00"/>
+        <edge id="-887922323#0" measuredCount="154" deficit="0" GEH="0.00"/>
+        <edge id="887922323#0" measuredCount="230" deficit="0" GEH="0.00"/>
+        <edge id="1159725539" measuredCount="592" deficit="0" GEH="0.00"/>
+        <edge id="366862999" measuredCount="757" deficit="0" GEH="0.00"/>
+        <edge id="29451131" measuredCount="594" deficit="0" GEH="0.00"/>
+        <edge id="33610509#0" measuredCount="567" deficit="0" GEH="0.00"/>
+        <edge id="546625145" measuredCount="194" deficit="0" GEH="0.00"/>
+        <edge id="366862992" measuredCount="255" deficit="0" GEH="0.00"/>
+        <edge id="366862993" measuredCount="203" deficit="0" GEH="0.00"/>
+        <edge id="546625146" measuredCount="308" deficit="0" GEH="0.00"/>
+        <edge id="-837636797#1" measuredCount="299" deficit="0" GEH="0.00"/>
+        <edge id="837636797#1" measuredCount="200" deficit="0" GEH="0.00"/>
+        <edge id="-118792333#0" measuredCount="163" deficit="0" GEH="0.00"/>
+        <edge id="118792333#0" measuredCount="108" deficit="0" GEH="0.00"/>
+        <edge id="366862963" measuredCount="1992" deficit="0" GEH="0.00"/>
+        <edge id="552329935" measuredCount="2346" deficit="0" GEH="0.00"/>
+    </interval>
+</data>

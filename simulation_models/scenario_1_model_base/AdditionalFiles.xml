@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Szenario 1: Messungen auf allen Kanten (Pfade relativ zu dieser Datei)
+     - ASP_1h:   Fahrzeuge pro Kante in der Spitzenstunde 0-3600 s -> Vergleich mit den Zaehlwerten (Attribut "entered")
+     - ASP_15min: Viertelstundenwerte 0-4500 s -> Geschwindigkeit, Dichte, Belegung fuer die Stauanalyse -->
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+
+    <edgeData id="ASP_1h" begin="0" end="3600" period="3600"
+              file="../../simulation_output/scenario_1_edgedata_1h.xml" excludeEmpty="true"/>
+
+    <edgeData id="ASP_15min" begin="0" end="4500" period="900"
+              file="../../simulation_output/scenario_1_edgedata_15min.xml" excludeEmpty="true"/>
+
+</additional>

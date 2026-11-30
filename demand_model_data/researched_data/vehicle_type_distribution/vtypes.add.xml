@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fahrzeugtypen fuer die Nachfrage: Personenwagen und Lastwagen (SUMO-Standardwerte der Fahrzeugklassen) -->
+<additional>
+    <vType id="pw" vClass="passenger"/>
+    <vType id="lw" vClass="truck"/>
+</additional>

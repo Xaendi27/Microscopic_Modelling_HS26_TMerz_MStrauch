@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-30T17:17:07.674846+01:00 by Eclipse SUMO GUI 1.27.1
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\xande\Dokumente\ETHZ\Master\2026-1\Microscopic Modelling\Project\Microscopic_Modelling_HS26_TMerz_MStrauch\simulation_models\scenario_1_model_base\Network.net.xml"/>
+        <route-files value="C:\Users\xande\Dokumente\ETHZ\Master\2026-1\Microscopic Modelling\Project\Microscopic_Modelling_HS26_TMerz_MStrauch\simulation_models\scenario_1_model_base\../../demand_model_data/researched_data/vehicle_type_distribution/vtypes.add.xml,C:\Users\xande\Dokumente\ETHZ\Master\2026-1\Microscopic Modelling\Project\Microscopic_Modelling_HS26_TMerz_MStrauch\simulation_models\scenario_1_model_base\../../demand_model_data/researched_data/demand_data/demand_pw.rou.xml,C:\Users\xande\Dokumente\ETHZ\Master\2026-1\Microscopic Modelling\Project\Microscopic_Modelling_HS26_TMerz_MStrauch\simulation_models\scenario_1_model_base\../../demand_model_data/researched_data/demand_data/demand_lw.rou.xml"/>
+        <additional-files value="C:\Users\xande\Dokumente\ETHZ\Master\2026-1\Microscopic Modelling\Project\Microscopic_Modelling_HS26_TMerz_MStrauch\simulation_models\scenario_1_model_base\AdditionalFiles.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="C:\Users\xande\Dokumente\ETHZ\Master\2026-1\Microscopic Modelling\Project\Microscopic_Modelling_HS26_TMerz_MStrauch\simulation_models\scenario_1_model_base\../../simulation_output/scenario_1_summary.xml"/>
+        <tripinfo-output value="C:\Users\xande\Dokumente\ETHZ\Master\2026-1\Microscopic Modelling\Project\Microscopic_Modelling_HS26_TMerz_MStrauch\simulation_models\scenario_1_model_base\../../simulation_output/scenario_1_tripinfo.xml"/>
+        <statistic-output value="C:\Users\xande\Dokumente\ETHZ\Master\2026-1\Microscopic Modelling\Project\Microscopic_Modelling_HS26_TMerz_MStrauch\simulation_models\scenario_1_model_base\../../simulation_output/scenario_1_statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="4500"/>
+        <step-length value="0.5"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <time-to-teleport value="300"/>
+    </processing>
+
+    <report>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="1637273.56" clockEnd="1637998.53" clockDuration="724.97" traciDuration="49.98" realTimeFactor="6.21" vehicleUpdatesPerSecond="26181.65" personUpdatesPerSecond="0.00" begin="0.00" end="4500.00" duration="4500.00"/>
+    <vehicles loaded="9353" inserted="8289" running="3380" waiting="1064"/>
+    <teleports total="430" jam="187" yield="206" wrongLane="37"/>
+    <safety collisions="0" emergencyStops="0" emergencyBraking="2"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="4909" routeLength="7936.62" speed="19.77" duration="480.31" waitingTime="114.92" timeLoss="183.49" departDelay="1.61" departDelayWaiting="-1.00" totalTravelTime="2357857.00" totalDepartDelay="7887.24"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>
