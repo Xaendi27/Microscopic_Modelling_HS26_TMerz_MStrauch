@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- generated on 2026-12-14T13:26:58.226287+01:00 by Eclipse SUMO GUI 1.27.1
+<!-- generated on 2026-12-14T16:43:07.329753+01:00 by Eclipse SUMO GUI 1.27.1
 <sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
 
     <input>
@@ -39,7 +39,7 @@
 -->
 
 <statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
-    <performance clockBegin="269452.16" clockEnd="270197.08" clockDuration="744.92" traciDuration="80.29" realTimeFactor="6.04" vehicleUpdatesPerSecond="6736.56" personUpdatesPerSecond="0.00" begin="0.00" end="4500.00" duration="4500.00"/>
+    <performance clockBegin="281222.55" clockEnd="281562.99" clockDuration="340.44" traciDuration="46.45" realTimeFactor="13.22" vehicleUpdatesPerSecond="14740.42" personUpdatesPerSecond="0.00" begin="0.00" end="4500.00" duration="4500.00"/>
     <vehicles loaded="7587" inserted="7587" running="0" waiting="0"/>
     <teleports total="0" jam="0" yield="0" wrongLane="0"/>
     <safety collisions="0" emergencyStops="0" emergencyBraking="0"/>
