@@ -1,77 +1,872 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Zaehlwerte Personenwagen [Fz/h] = Total x (1 - LW-Anteil)
-     Quelle: Zaehlstellen_Kalibrierung_3.xlsx (ASP, NPVM 2023), Zeitraum 1 h, 70 Zaehlkanten. -->
+<!-- Zaehlwerte Personenwagen [Fz/Viertelstunde]
+     Quelle: Zaehlstellen_Kalibrierung_3.xlsx (ASP, NPVM 2023), 70 Zaehlkanten.
+     3 h in Viertelstunden (0-10800 s), Anteile am ASP-Stundenwert:
+       PW: 17.5/18/19/20.5 | 22.5/27.5/27.5/22.5 | 20.5/19/18/17.5 %  (75 / 100 / 75 %, PHF 0.91)
+       LW: 23.5/24/24/24.5 | 24.5/25.5/25.5/24.5 | 24.5/24/24/23.5 %  (96 / 100 / 96 %) -->
 <data>
-    <interval id="ASP" begin="0" end="3600">
-        <edge id="473163787" entered="2087"/>  <!-- A1 Autobahn, hinaus -->
-        <edge id="235004422" entered="2492"/>  <!-- A2 Autobahn, hinein -->
-        <edge id="659364980" entered="315"/>  <!-- A3 Autobahnrampe, Einfahrt -->
-        <edge id="546687982" entered="440"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
-        <edge id="135109991#1" entered="112"/>  <!-- A5 Deutsche Strasse, hinein -->
-        <edge id="-135109991#1" entered="139"/>  <!-- A5 Deutsche Strasse, hinaus -->
-        <edge id="97427284#2" entered="241"/>  <!-- A6 Untervazerstrasse, hinein -->
-        <edge id="-97427284#2" entered="294"/>  <!-- A6 Untervazerstrasse, hinaus -->
-        <edge id="1159214973" entered="256"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
-        <edge id="546687983" entered="234"/>  <!-- A8 Autobahnrampe, Einfahrt -->
-        <edge id="-10057610#1" entered="114"/>  <!-- A9 Prättigauerstrasse, hinein -->
-        <edge id="10057610#1" entered="170"/>  <!-- A9 Prättigauerstrasse, hinaus -->
-        <edge id="33100564" entered="509"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
-        <edge id="-33100564" entered="765"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
-        <edge id="-887922323#0" entered="154"/>  <!-- A11 Landstrasse, hinein -->
-        <edge id="887922323#0" entered="230"/>  <!-- A11 Landstrasse, hinaus -->
-        <edge id="1159725539" entered="592"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
-        <edge id="366862999" entered="757"/>  <!-- A13 Autobahnrampe, Einfahrt -->
-        <edge id="29451131" entered="594"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
-        <edge id="33610509#0" entered="567"/>  <!-- A15 Autobahnrampe, Einfahrt -->
-        <edge id="546625145" entered="194"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
-        <edge id="366862992" entered="255"/>  <!-- A17 Autobahnrampe, Einfahrt -->
-        <edge id="366862993" entered="203"/>  <!-- A18 Autobahnrampe, Einfahrt -->
-        <edge id="546625146" entered="308"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
-        <edge id="-837636797#1" entered="200"/>  <!-- A20 Maienfelderstrasse, hinein -->
-        <edge id="837636797#1" entered="299"/>  <!-- A20 Maienfelderstrasse, hinaus -->
-        <edge id="-118792333#0" entered="163"/>  <!-- A21 Aeuli, hinein -->
-        <edge id="118792333#0" entered="108"/>  <!-- A21 Aeuli, hinaus -->
-        <edge id="366862963" entered="1992"/>  <!-- A22 Autobahn, hinein -->
-        <edge id="552329935" entered="2346"/>  <!-- A23 Autobahn, hinaus -->
-        <edge id="-176150470#0" entered="176"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
-        <edge id="-135932022#0" entered="266"/>  <!-- A25 Nebenstrasse, nach Westen -->
-        <edge id="176150470#4" entered="350"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
-        <edge id="-176150470#4" entered="234"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
-        <edge id="4801523" entered="213"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
-        <edge id="-33101347#0" entered="319"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
-        <edge id="796261260#7" entered="75"/>  <!-- A28 Landstrasse, nach Nordwesten -->
-        <edge id="-796261260#7" entered="75"/>  <!-- A28 Landstrasse, nach Südosten -->
-        <edge id="366862937" entered="2443"/>  <!-- A29 Autobahn, nach Nordwesten -->
-        <edge id="366862955" entered="2059"/>  <!-- A29 Autobahn, nach Südosten -->
-        <edge id="43945596#2" entered="60"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
-        <edge id="-43945596#2" entered="59"/>  <!-- A31 Staatsstrasse, nach Südosten -->
-        <edge id="366862975" entered="1160"/>  <!-- A35 Nationalstrasse, nach Westen -->
-        <edge id="-366862975" entered="1085"/>  <!-- A35 Nationalstrasse, nach Osten -->
-        <edge id="244612937" entered="466"/>  <!-- A36 Kantonsstrasse, nach Norden -->
-        <edge id="-1216413101" entered="380"/>  <!-- A36 Kantonsstrasse, nach Süden -->
-        <edge id="1216413102#2" entered="114"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
-        <edge id="-1216413102#2" entered="170"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
-        <edge id="218916501" entered="236"/>  <!-- A38 Kantonsstrasse, nach Norden -->
-        <edge id="-218916501" entered="236"/>  <!-- A38 Kantonsstrasse, nach Süden -->
-        <edge id="251386231#2" entered="93"/>  <!-- A39 Tardisstrasse, nach Norden -->
-        <edge id="-251386231#2" entered="94"/>  <!-- A39 Tardisstrasse, nach Süden -->
-        <edge id="473277566" entered="2281"/>  <!-- A40 Autobahn, nach Norden -->
-        <edge id="366862956" entered="2033"/>  <!-- A40 Autobahn, nach Süden -->
-        <edge id="251386208" entered="236"/>  <!-- A41 Kantonsstrasse, nach Norden -->
-        <edge id="-251386208" entered="236"/>  <!-- A41 Kantonsstrasse, nach Süden -->
-        <edge id="807871939#1" entered="225"/>  <!-- A42 Kantonsstrasse, nach Norden -->
-        <edge id="-251386209#0" entered="225"/>  <!-- A42 Kantonsstrasse, nach Süden -->
-        <edge id="135110207#3" entered="213"/>  <!-- A43 Kantonsstrasse, nach Norden -->
-        <edge id="-135110207#3" entered="213"/>  <!-- A43 Kantonsstrasse, nach Süden -->
-        <edge id="95828811#1" entered="256"/>  <!-- A44 Kantonsstrasse, nach Norden -->
-        <edge id="-95828811#1" entered="256"/>  <!-- A44 Kantonsstrasse, nach Süden -->
-        <edge id="263855636" entered="326"/>  <!-- A46 Deutsche Strasse, nach Norden -->
-        <edge id="-263855636" entered="325"/>  <!-- A46 Deutsche Strasse, nach Süden -->
-        <edge id="366862967" entered="2137"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
-        <edge id="366862965" entered="1804"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
-        <edge id="366862968" entered="1690"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
-        <edge id="366862966" entered="1464"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
-        <edge id="473163784" entered="2050"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
-        <edge id="473163788" entered="1773"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    <interval id="H1_Q1" begin="0" end="900">  <!-- Anfangsstunde, Viertelstunde 1: 17.5 % -->
+        <edge id="473163787" entered="365"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="436"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="55"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="77"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="20"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="24"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="42"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="52"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="45"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="41"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="20"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="30"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="89"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="134"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="27"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="40"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="104"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="133"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="104"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="99"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="34"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="45"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="35"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="54"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="35"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="53"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="29"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="19"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="349"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="411"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="31"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="47"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="61"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="41"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="37"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="56"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="13"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="13"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="427"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="361"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="203"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="190"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="82"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="67"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="20"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="30"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="41"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="41"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="16"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="17"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="399"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="356"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="41"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="41"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="39"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="39"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="37"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="37"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="45"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="45"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="57"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="57"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="374"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="315"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="296"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="256"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="359"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="310"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H1_Q2" begin="900" end="1800">  <!-- Anfangsstunde, Viertelstunde 2: 18 % -->
+        <edge id="473163787" entered="376"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="449"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="57"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="79"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="20"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="25"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="43"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="53"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="46"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="42"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="21"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="31"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="92"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="138"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="28"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="42"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="107"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="136"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="107"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="102"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="35"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="46"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="36"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="55"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="36"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="54"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="29"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="19"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="359"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="422"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="32"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="48"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="63"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="42"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="38"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="57"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="14"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="14"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="440"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="371"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="209"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="195"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="84"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="68"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="21"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="31"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="43"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="43"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="17"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="17"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="411"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="366"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="43"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="43"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="40"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="40"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="38"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="38"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="46"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="46"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="59"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="58"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="384"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="325"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="304"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="264"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="369"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="319"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H1_Q3" begin="1800" end="2700">  <!-- Anfangsstunde, Viertelstunde 3: 19 % -->
+        <edge id="473163787" entered="396"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="473"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="60"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="84"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="21"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="27"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="46"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="56"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="49"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="45"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="22"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="32"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="97"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="145"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="29"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="44"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="112"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="144"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="113"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="108"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="37"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="49"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="39"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="59"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="38"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="57"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="31"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="21"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="378"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="446"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="33"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="51"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="67"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="45"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="40"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="61"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="14"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="14"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="464"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="391"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="220"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="206"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="89"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="72"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="22"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="32"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="45"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="45"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="18"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="18"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="433"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="386"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="45"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="45"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="43"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="43"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="40"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="40"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="49"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="49"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="62"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="62"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="406"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="343"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="321"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="278"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="390"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="337"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H1_Q4" begin="2700" end="3600">  <!-- Anfangsstunde, Viertelstunde 4: 20.5 % -->
+        <edge id="473163787" entered="428"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="511"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="64"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="90"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="23"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="29"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="50"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="60"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="52"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="48"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="23"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="35"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="104"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="157"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="32"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="47"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="121"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="155"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="122"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="116"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="40"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="52"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="42"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="63"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="41"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="61"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="33"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="22"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="408"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="481"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="36"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="54"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="72"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="48"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="44"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="65"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="15"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="15"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="501"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="422"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="12"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="12"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="238"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="223"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="95"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="78"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="23"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="35"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="48"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="48"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="19"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="19"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="468"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="417"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="48"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="48"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="46"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="46"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="44"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="44"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="52"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="52"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="67"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="67"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="438"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="370"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="347"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="300"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="420"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="363"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H2_Q1" begin="3600" end="4500">  <!-- Spitzenstunde (ASP), Viertelstunde 1: 22.5 % -->
+        <edge id="473163787" entered="470"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="561"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="71"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="99"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="25"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="31"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="54"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="66"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="58"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="53"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="26"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="38"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="114"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="172"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="35"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="52"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="133"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="170"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="134"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="128"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="44"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="57"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="46"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="69"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="45"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="67"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="37"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="24"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="448"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="528"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="40"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="60"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="79"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="53"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="48"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="72"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="17"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="17"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="550"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="463"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="14"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="13"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="261"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="244"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="105"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="86"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="26"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="38"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="53"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="53"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="21"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="21"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="513"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="457"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="53"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="53"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="51"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="51"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="48"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="48"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="58"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="58"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="73"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="73"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="481"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="406"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="380"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="329"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="461"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="399"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H2_Q2" begin="4500" end="5400">  <!-- Spitzenstunde (ASP), Viertelstunde 2: 27.5 % -->
+        <edge id="473163787" entered="574"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="685"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="87"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="121"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="31"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="38"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="66"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="81"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="70"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="64"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="31"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="47"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="140"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="210"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="42"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="63"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="163"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="208"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="163"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="156"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="53"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="70"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="56"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="85"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="55"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="82"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="45"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="30"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="548"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="645"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="48"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="73"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="96"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="64"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="59"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="88"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="21"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="21"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="672"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="566"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="17"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="16"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="319"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="298"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="128"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="105"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="31"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="47"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="65"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="65"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="25"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="26"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="627"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="559"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="65"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="65"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="62"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="62"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="59"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="59"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="70"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="70"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="90"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="89"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="588"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="496"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="465"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="403"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="564"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="488"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H2_Q3" begin="5400" end="6300">  <!-- Spitzenstunde (ASP), Viertelstunde 3: 27.5 % -->
+        <edge id="473163787" entered="574"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="685"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="87"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="121"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="31"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="38"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="66"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="81"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="70"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="64"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="31"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="47"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="140"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="210"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="42"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="63"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="163"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="208"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="163"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="156"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="53"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="70"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="56"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="85"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="55"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="82"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="45"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="30"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="548"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="645"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="48"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="73"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="96"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="64"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="59"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="88"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="21"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="21"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="672"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="566"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="17"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="16"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="319"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="298"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="128"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="105"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="31"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="47"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="65"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="65"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="25"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="26"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="627"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="559"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="65"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="65"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="62"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="62"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="59"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="59"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="70"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="70"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="89"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="89"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="588"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="496"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="465"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="403"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="564"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="488"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H2_Q4" begin="6300" end="7200">  <!-- Spitzenstunde (ASP), Viertelstunde 4: 22.5 % -->
+        <edge id="473163787" entered="470"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="561"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="71"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="99"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="25"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="31"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="54"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="66"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="58"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="53"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="26"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="38"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="114"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="172"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="35"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="52"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="133"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="170"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="133"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="128"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="43"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="57"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="46"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="69"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="45"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="67"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="37"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="24"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="448"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="528"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="40"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="60"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="79"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="53"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="48"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="72"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="17"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="17"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="550"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="463"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="13"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="13"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="261"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="244"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="105"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="85"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="26"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="38"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="53"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="53"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="21"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="21"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="513"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="457"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="53"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="53"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="51"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="51"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="48"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="48"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="58"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="58"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="73"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="73"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="481"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="406"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="380"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="329"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="461"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="399"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H3_Q1" begin="7200" end="8100">  <!-- Abschlussstunde, Viertelstunde 1: 20.5 % -->
+        <edge id="473163787" entered="428"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="511"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="64"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="90"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="23"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="29"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="50"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="60"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="52"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="48"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="23"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="35"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="104"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="157"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="31"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="47"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="121"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="155"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="122"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="116"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="40"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="52"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="42"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="63"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="41"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="61"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="33"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="22"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="408"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="481"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="36"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="54"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="72"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="48"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="44"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="65"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="15"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="15"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="501"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="422"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="12"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="12"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="238"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="223"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="95"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="78"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="23"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="35"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="48"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="48"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="19"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="19"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="468"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="417"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="48"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="48"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="46"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="46"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="44"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="44"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="52"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="52"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="67"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="67"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="438"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="370"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="346"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="300"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="420"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="363"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H3_Q2" begin="8100" end="9000">  <!-- Abschlussstunde, Viertelstunde 2: 19 % -->
+        <edge id="473163787" entered="396"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="473"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="60"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="84"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="21"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="27"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="46"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="56"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="49"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="44"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="22"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="32"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="97"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="145"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="29"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="44"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="112"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="144"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="113"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="108"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="37"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="49"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="39"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="59"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="38"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="57"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="31"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="21"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="378"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="446"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="33"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="50"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="66"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="44"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="40"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="61"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="14"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="14"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="464"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="391"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="220"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="206"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="88"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="72"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="22"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="32"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="45"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="45"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="18"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="18"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="433"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="386"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="45"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="45"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="43"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="43"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="40"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="40"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="49"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="49"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="62"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="62"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="406"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="343"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="321"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="278"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="389"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="337"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H3_Q3" begin="9000" end="9900">  <!-- Abschlussstunde, Viertelstunde 3: 18 % -->
+        <edge id="473163787" entered="376"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="449"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="57"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="79"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="20"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="25"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="43"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="53"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="46"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="42"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="20"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="30"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="92"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="138"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="28"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="41"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="107"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="136"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="107"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="102"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="35"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="46"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="36"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="55"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="36"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="54"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="29"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="19"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="359"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="422"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="32"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="48"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="63"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="42"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="38"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="57"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="14"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="14"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="440"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="371"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="209"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="195"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="84"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="68"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="20"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="30"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="43"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="43"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="17"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="17"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="411"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="366"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="43"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="43"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="40"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="40"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="38"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="38"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="46"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="46"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="59"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="58"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="384"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="325"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="304"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="264"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="369"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="319"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
+    </interval>
+    <interval id="H3_Q4" begin="9900" end="10800">  <!-- Abschlussstunde, Viertelstunde 4: 17.5 % -->
+        <edge id="473163787" entered="365"/>  <!-- A1 Autobahn, hinaus -->
+        <edge id="235004422" entered="436"/>  <!-- A2 Autobahn, hinein -->
+        <edge id="659364980" entered="55"/>  <!-- A3 Autobahnrampe, Einfahrt -->
+        <edge id="546687982" entered="77"/>  <!-- A4 Autobahnrampe, Ausfahrt -->
+        <edge id="135109991#1" entered="20"/>  <!-- A5 Deutsche Strasse, hinein -->
+        <edge id="-135109991#1" entered="24"/>  <!-- A5 Deutsche Strasse, hinaus -->
+        <edge id="97427284#2" entered="42"/>  <!-- A6 Untervazerstrasse, hinein -->
+        <edge id="-97427284#2" entered="51"/>  <!-- A6 Untervazerstrasse, hinaus -->
+        <edge id="1159214973" entered="45"/>  <!-- A7 Autobahnrampe, Ausfahrt -->
+        <edge id="546687983" entered="41"/>  <!-- A8 Autobahnrampe, Einfahrt -->
+        <edge id="-10057610#1" entered="20"/>  <!-- A9 Prättigauerstrasse, hinein -->
+        <edge id="10057610#1" entered="30"/>  <!-- A9 Prättigauerstrasse, hinaus -->
+        <edge id="33100564" entered="89"/>  <!-- A10 Hauptstrasse (ohne Name), hinein -->
+        <edge id="-33100564" entered="134"/>  <!-- A10 Hauptstrasse (ohne Name), hinaus -->
+        <edge id="-887922323#0" entered="27"/>  <!-- A11 Landstrasse, hinein -->
+        <edge id="887922323#0" entered="40"/>  <!-- A11 Landstrasse, hinaus -->
+        <edge id="1159725539" entered="104"/>  <!-- A12 Autobahnrampe, Ausfahrt -->
+        <edge id="366862999" entered="133"/>  <!-- A13 Autobahnrampe, Einfahrt -->
+        <edge id="29451131" entered="104"/>  <!-- A14 Autobahnrampe, Ausfahrt -->
+        <edge id="33610509#0" entered="99"/>  <!-- A15 Autobahnrampe, Einfahrt -->
+        <edge id="546625145" entered="34"/>  <!-- A16 Autobahnrampe, Ausfahrt -->
+        <edge id="366862992" entered="45"/>  <!-- A17 Autobahnrampe, Einfahrt -->
+        <edge id="366862993" entered="35"/>  <!-- A18 Autobahnrampe, Einfahrt -->
+        <edge id="546625146" entered="54"/>  <!-- A19 Autobahnrampe, Ausfahrt -->
+        <edge id="-837636797#1" entered="35"/>  <!-- A20 Maienfelderstrasse, hinein -->
+        <edge id="837636797#1" entered="53"/>  <!-- A20 Maienfelderstrasse, hinaus -->
+        <edge id="-118792333#0" entered="29"/>  <!-- A21 Aeuli, hinein -->
+        <edge id="118792333#0" entered="19"/>  <!-- A21 Aeuli, hinaus -->
+        <edge id="366862963" entered="349"/>  <!-- A22 Autobahn, hinein -->
+        <edge id="552329935" entered="410"/>  <!-- A23 Autobahn, hinaus -->
+        <edge id="-176150470#0" entered="31"/>  <!-- A25 Nebenstrasse, nach Nordosten -->
+        <edge id="-135932022#0" entered="47"/>  <!-- A25 Nebenstrasse, nach Westen -->
+        <edge id="176150470#4" entered="61"/>  <!-- A26 Nebenstrasse, nach Südwesten -->
+        <edge id="-176150470#4" entered="41"/>  <!-- A26 Nebenstrasse, nach Nordosten -->
+        <edge id="4801523" entered="37"/>  <!-- A27 Nebenstrasse, nach Nordosten -->
+        <edge id="-33101347#0" entered="56"/>  <!-- A27 Nebenstrasse, nach Südwesten -->
+        <edge id="796261260#7" entered="13"/>  <!-- A28 Landstrasse, nach Nordwesten -->
+        <edge id="-796261260#7" entered="13"/>  <!-- A28 Landstrasse, nach Südosten -->
+        <edge id="366862937" entered="427"/>  <!-- A29 Autobahn, nach Nordwesten -->
+        <edge id="366862955" entered="361"/>  <!-- A29 Autobahn, nach Südosten -->
+        <edge id="43945596#2" entered="10"/>  <!-- A31 Staatsstrasse, nach Nordwesten -->
+        <edge id="-43945596#2" entered="11"/>  <!-- A31 Staatsstrasse, nach Südosten -->
+        <edge id="366862975" entered="203"/>  <!-- A35 Nationalstrasse, nach Westen -->
+        <edge id="-366862975" entered="190"/>  <!-- A35 Nationalstrasse, nach Osten -->
+        <edge id="244612937" entered="82"/>  <!-- A36 Kantonsstrasse, nach Norden -->
+        <edge id="-1216413101" entered="66"/>  <!-- A36 Kantonsstrasse, nach Süden -->
+        <edge id="1216413102#2" entered="20"/>  <!-- A37 Prättigauerstrasse, nach Osten -->
+        <edge id="-1216413102#2" entered="30"/>  <!-- A37 Prättigauerstrasse, nach Westen -->
+        <edge id="218916501" entered="41"/>  <!-- A38 Kantonsstrasse, nach Norden -->
+        <edge id="-218916501" entered="41"/>  <!-- A38 Kantonsstrasse, nach Süden -->
+        <edge id="251386231#2" entered="16"/>  <!-- A39 Tardisstrasse, nach Norden -->
+        <edge id="-251386231#2" entered="16"/>  <!-- A39 Tardisstrasse, nach Süden -->
+        <edge id="473277566" entered="399"/>  <!-- A40 Autobahn, nach Norden -->
+        <edge id="366862956" entered="356"/>  <!-- A40 Autobahn, nach Süden -->
+        <edge id="251386208" entered="41"/>  <!-- A41 Kantonsstrasse, nach Norden -->
+        <edge id="-251386208" entered="41"/>  <!-- A41 Kantonsstrasse, nach Süden -->
+        <edge id="807871939#1" entered="39"/>  <!-- A42 Kantonsstrasse, nach Norden -->
+        <edge id="-251386209#0" entered="39"/>  <!-- A42 Kantonsstrasse, nach Süden -->
+        <edge id="135110207#3" entered="37"/>  <!-- A43 Kantonsstrasse, nach Norden -->
+        <edge id="-135110207#3" entered="37"/>  <!-- A43 Kantonsstrasse, nach Süden -->
+        <edge id="95828811#1" entered="45"/>  <!-- A44 Kantonsstrasse, nach Norden -->
+        <edge id="-95828811#1" entered="45"/>  <!-- A44 Kantonsstrasse, nach Süden -->
+        <edge id="263855636" entered="57"/>  <!-- A46 Deutsche Strasse, nach Norden -->
+        <edge id="-263855636" entered="57"/>  <!-- A46 Deutsche Strasse, nach Süden -->
+        <edge id="366862967" entered="374"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Nordwesten -->
+        <edge id="366862965" entered="315"/>  <!-- A47 Autobahn zwischen Ab- und Auffahrt, Anschluss Maienfeld/Bad Ragaz, nach Südosten -->
+        <edge id="366862968" entered="296"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Norden -->
+        <edge id="366862966" entered="256"/>  <!-- A48 Autobahn zwischen Ab- und Auffahrt, Anschluss Landquart, nach Süden -->
+        <edge id="473163784" entered="359"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Norden -->
+        <edge id="473163788" entered="310"/>  <!-- A49 Autobahn zwischen Ab- und Auffahrt, Anschluss Süd, nach Süden -->
     </interval>
 </data>

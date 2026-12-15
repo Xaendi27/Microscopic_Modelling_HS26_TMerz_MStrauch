@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Szenario 1: Basisszenario, Abendspitze (ASP 17-18 Uhr, NPVM 2023)
-     Simulationszeit 0-3600 s = Spitzenstunde, danach 900 s Auslaufzeit, damit alle Fahrzeuge das Netz verlassen.
+     Simulationszeit 3 h (16-19 Uhr): 0-3600 s Anfangsstunde, 3600-7200 s Spitzenstunde, 7200-10800 s Abschlussstunde,
+     danach 900 s Auslaufzeit, damit alle Fahrzeuge das Netz verlassen.
      Starten aus diesem Ordner:  sumo -c Configuration.sumocfg   (oder sumo-gui) -->
 <configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
 
@@ -13,7 +14,7 @@
 
     <time>
         <begin value="0"/>
-        <end value="4500"/>
+        <end value="11700"/>
         <step-length value="0.5"/>
     </time>
 
