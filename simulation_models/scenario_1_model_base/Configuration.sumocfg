@@ -28,9 +28,9 @@
     </random_number>
 
     <output>
-        <summary-output value="../../simulation_output/scenario_1_summary.xml"/>
-        <tripinfo-output value="../../simulation_output/scenario_1_tripinfo.xml"/>
-        <statistic-output value="../../simulation_output/scenario_1_statistics.xml"/>
+        <summary-output value="../../simulation_output/scenario_1/scenario_1_summary.xml"/>
+        <tripinfo-output value="../../simulation_output/scenario_1/scenario_1_tripinfo.xml"/>
+        <statistic-output value="../../simulation_output/scenario_1/scenario_1_statistics.xml"/>
     </output>
 
     <report>
