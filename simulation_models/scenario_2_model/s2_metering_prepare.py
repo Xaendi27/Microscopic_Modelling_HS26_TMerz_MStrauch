@@ -22,7 +22,7 @@ import sumolib
 # ------------------------------------------------------------------ ANPASSEN
 HERE = Path(__file__).resolve().parent
 BASE_CFG = HERE / "Configuration.sumocfg"
-OUT_DIR = HERE / "metering"
+OUT_DIR = HERE
 SOUTH_EDGE = "177098124"  # letzte Kante der Sued-Zufahrt (nur fuer --list)
 WEST_EDGE = "177098115"  # Zufahrt von Westen, auf der die Ampel stehen soll
 SETBACK = 5.0             # m, Haltelinie der Ampel bis Haltelinie des Kreisels
@@ -158,8 +158,8 @@ def main():
             el.set("value", absolute(el.get("value"))[0].as_posix())
     if find_option(root, "output-prefix") is None:
         ET.SubElement(out_sec, "output-prefix", value="s2_")
-    cfg.write(OUT_DIR / "Configuration.sumocfg", encoding="utf-8", xml_declaration=True)
-    print("Fertig:", OUT_DIR / "Configuration.sumocfg")
+    cfg.write(OUT_DIR / "Configuration_metering.sumocfg", encoding="utf-8", xml_declaration=True)
+    print("Fertig:", OUT_DIR / "Configuration_metering.sumocfg")
 
 
 if __name__ == "__main__":
