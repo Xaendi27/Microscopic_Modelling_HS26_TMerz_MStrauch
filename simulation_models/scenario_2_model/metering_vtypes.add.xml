@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fahrzeugtypen fuer die Nachfrage: Personenwagen und Lastwagen (SUMO-Standardwerte der Fahrzeugklassen) -->
+<additional>
+    <vType id="pw" vClass="passenger" length="5.0" minGap="2.5" carFollowModel="Krauss" desiredMaxSpeed="35" speedFactor="normc(1.01,0.08,0.78,1.25)" speedDev="0" sigma="0.4" tau="1.75" laneChangeModel="LC2013" lcStrategic="0.9" lcSpeedGain="1" lcSpeedGainUrgency="50" lcCooperative="0.8" startupDelay="0.75" impatience="0.5"/>
+    <vType id="lw" vClass="truck" length="10.0" minGap="5.0" carFollowModel="Krauss" desiredMaxSpeed="22.22" speedFactor="1.0" speedDev="0" sigma="0.2" tau="2" laneChangeModel="LC2013" lcStrategic="1" lcSpeedGain="1"  lcCooperative="0.8" startupDelay="0.75" impatience="0.5"/>
+</additional>
