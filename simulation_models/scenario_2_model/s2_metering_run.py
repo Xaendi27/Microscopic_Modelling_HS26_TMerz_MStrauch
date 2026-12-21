@@ -36,13 +36,13 @@ SOUTH_EDGES = [
     "1159467907",
 ]  # Sued-Zufahrt, vom Kreisel aus rueckwaerts (evtl. mehrere)
 WEST_QUEUE_EDGES = [WEST_EDGE]  # Stauraum West, vom Kreisel aus rueckwaerts
-WEST_QUEUE_MAX = 11  # Fz; darueber wird das Metering ausgesetzt
+WEST_QUEUE_MAX = 6  # Fz; darueber wird das Metering ausgesetzt
 
-YELLOW = 3.0  # s
+YELLOW = 0  # s
 QUEUE_SPEED = 10 / 3.6  # m/s, darunter gilt ein Fahrzeug als im Rueckstau
 # onoff
-Q_ON, Q_OFF = 6, 2  # Fz Rueckstau Sued: Rot anfordern / Rot beenden
-RED_MIN, RED_MAX = 10.0, 25.0  # s
+Q_ON, Q_OFF = 9, 2  # Fz Rueckstau Sued: Rot anfordern / Rot beenden
+RED_MIN, RED_MAX = 8.0, 25.0  # s
 GREEN_MIN = 20.0  # s
 # alinea
 CYCLE = 45.0  # s

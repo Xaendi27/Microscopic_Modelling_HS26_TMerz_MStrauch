@@ -1,0 +1,12 @@
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Figures and tables from scenario_analysis.ipynb
+simulation_analysis/figures/
+
+# simulation results
+simulation_output/
