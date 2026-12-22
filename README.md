@@ -31,3 +31,7 @@ project-root/
 ├── simulation_output/
 └── simulation_analysis/
 ```
+
+
+python s2_metering_run.py --mode none --gui     # ohne Metering, Ampel immer grün
+python s2_metering_run.py --mode onoff --gui    # mit Metering
