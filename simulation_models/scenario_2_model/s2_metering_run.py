@@ -80,8 +80,6 @@ def main():
             a.seed,
             "--output-prefix",
             tag,
-            "--no-step-log",
-            "true",
             "--tripinfo-output",
             str((OUT / "tripinfo.xml").resolve()),
             "--tripinfo-output.write-unfinished",
@@ -89,9 +87,8 @@ def main():
             "--statistic-output",
             str((OUT / "statistics.xml").resolve()),
             "--duration-log.statistics",
-            "true",
+            "true"
         ]
-        + (["--start", "--quit-on-end"] if a.gui else [])
     )
     dt = traci.simulation.getDeltaT()
     end = traci.simulation.getEndTime()

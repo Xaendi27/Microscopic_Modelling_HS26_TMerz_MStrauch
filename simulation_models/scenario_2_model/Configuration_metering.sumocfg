@@ -5,7 +5,7 @@
         <net-file value="Network_metering.net.xml" />
         
         <route-files value="metering_vtypes.add.xml,demand_pw_metering.rou.xml,demand_lw_metering.rou.xml" />
-        <additional-files value="../../simulation_models/scenario_2_model/AdditionalFiles.xml" />
+        <additional-files value="AdditionalFiles.xml" />
     </input>
 
     <time>
