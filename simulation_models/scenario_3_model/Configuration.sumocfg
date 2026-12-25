@@ -28,9 +28,10 @@
     </random_number>
 
     <output>
-        <summary-output value="../../simulation_output/scenario_3/scenario_3_summary.xml"/>
-        <tripinfo-output value="../../simulation_output/scenario_3/scenario_3_tripinfo.xml"/>
-        <statistic-output value="../../simulation_output/scenario_3/scenario_3_statistics.xml"/>
+        <summary-output value="../../simulation_output/scenario_3/summary.xml"/>
+        <tripinfo-output value="../../simulation_output/scenario_3/tripinfo.xml"/>
+        <statistic-output value="../../simulation_output/scenario_3/statistics.xml"/>
+        <output-prefix value="s3_"/>
     </output>
 
     <report>

@@ -69,7 +69,7 @@ def main():
     p.add_argument("--seed", default="42")
     a = p.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    tag = f"s2_{a.mode}_{a.seed}_"
+    tag = f"s4_{a.mode}_{a.seed}_"
 
     traci.start(
         [

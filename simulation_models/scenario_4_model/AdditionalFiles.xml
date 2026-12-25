@@ -6,9 +6,9 @@
 <additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
 
     <edgeData id="ASP_1h" begin="0" end="10800" period="3600"
-              file="../../simulation_output/scenario_4/scenario_4_edgedata_1h.xml" excludeEmpty="true"/>
+              file="../../simulation_output/scenario_4/edgedata_1h.xml" excludeEmpty="true"/>
 
     <edgeData id="ASP_15min" begin="0" end="11700" period="900"
-              file="../../simulation_output/scenario_4/scenario_4_edgedata_15min.xml" excludeEmpty="true"/>
+              file="../../simulation_output/scenario_4/edgedata_15min.xml" excludeEmpty="true"/>
 
 </additional>
