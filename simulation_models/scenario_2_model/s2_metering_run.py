@@ -26,7 +26,7 @@ else:
 from sumolib import checkBinary
 
 # ------------------------------------------------------------------ ANPASSEN
-CFG = Path(__file__).resolve().parent / "Configuration_metering.sumocfg"
+CFG = Path(__file__).resolve().parent / "Configuration.sumocfg"
 OUT = Path(__file__).resolve().parents[2] / "simulation_output" / "scenario_2"
 TLS_ID = "METER_W"
 WEST_EDGE = "177098115"  # wie in s2_metering_prepare.py
@@ -87,7 +87,7 @@ def main():
             "--statistic-output",
             str((OUT / "statistics.xml").resolve()),
             "--duration-log.statistics",
-            "true"
+            "true",
         ]
     )
     dt = traci.simulation.getDeltaT()
