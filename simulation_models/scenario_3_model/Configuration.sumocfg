@@ -8,7 +8,7 @@
     <input>
         <net-file value="Network.net.xml"/>
         <!-- Fahrzeugtypen zuerst, dann die kalibrierte Nachfrage (routeSampler) -->
-        <route-files value="../../demand_model_data/researched_data/vehicle_type_distribution/vtypes.add.xml,../../simulation_models/scenario_3_model/demand_pw_scen3.rou.xml,../../simulation_models/scenario_3_model/demand_lw_scen3.rou.xml"/>
+        <route-files value="../../demand_model_data/researched_data/vehicle_type_distribution/vtypes.add.xml,../../simulation_models/scenario_3_model/demand_pw.rou.xml,../../simulation_models/scenario_3_model/demand_lw.rou.xml"/>
         <additional-files value="AdditionalFiles.xml"/>
     </input>
 
