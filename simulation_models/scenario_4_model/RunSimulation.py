@@ -16,7 +16,7 @@ from pathlib import Path
 
 if "SUMO_HOME" in os.environ:
     sys.path.append(str(Path(os.environ["SUMO_HOME"]) / "tools"))
-if "--gui" in sys.argv:
+if "--nogui" not in sys.argv:
     import traci
 else:
     try:
@@ -65,7 +65,7 @@ def queued(edges):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--mode", choices=["none", "onoff", "alinea"], default="onoff")
-    p.add_argument("--gui", action="store_true")
+    p.add_argument("--nogui", action="store_true")
     p.add_argument("--seed", default="42")
     a = p.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -73,7 +73,7 @@ def main():
 
     traci.start(
         [
-            checkBinary("sumo-gui" if a.gui else "sumo"),
+            checkBinary("sumo" if a.nogui else "sumo-gui"),
             "-c",
             str(CFG),
             "--seed",
