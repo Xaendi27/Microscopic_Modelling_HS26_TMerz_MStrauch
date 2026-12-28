@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-28T15:22:31.560278+01:00 by Eclipse SUMO GUI 1.28.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_4_model/Network.net.xml"/>
+        <route-files value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_4_model/../../demand_model_data/researched_data/vehicle_type_distribution/vtypes.add.xml,/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_4_model/demand_pw.rou.xml,/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_4_model/demand_lw.rou.xml"/>
+        <additional-files value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_4_model/AdditionalFiles.xml"/>
+    </input>
+
+    <output>
+        <output-prefix value="s4_none_"/>
+        <summary-output value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_4_model/../../simulation_output/scenario_4/summary.xml"/>
+        <tripinfo-output value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_output/scenario_4/tripinfo.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+        <statistic-output value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_output/scenario_4/statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="11700"/>
+        <step-length value="0.5"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <time-to-teleport value="-1"/>
+    </processing>
+
+    <report>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="63150"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="1798467751.56" clockEnd="1798467846.19" clockDuration="94.62" traciDuration="26.54" realTimeFactor="119.22" vehicleUpdatesPerSecond="220394.57" personUpdatesPerSecond="0.00" begin="0.00" end="11281.00" duration="11281.00"/>
+    <vehicles loaded="23106" inserted="23106" running="0" waiting="0"/>
+    <teleports total="0" jam="0" yield="0" wrongLane="0"/>
+    <safety collisions="0" emergencyStops="0" emergencyBraking="5"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="23106" routeLength="8713.61" speed="21.92" duration="451.28" waitingTime="10.78" timeLoss="153.40" departDelay="5.33" departDelayWaiting="0.00" totalTravelTime="10427308.00" totalDepartDelay="123285.37"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- generated on 2026-12-21T17:14:34.271679+01:00 by Eclipse SUMO sumo 1.28.0
+<!-- generated on 2026-12-28T14:51:38.250860+01:00 by Eclipse SUMO GUI 1.28.0
 <sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
 
     <input>
         <net-file value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/Network_metering.net.xml"/>
-        <route-files value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/metering_vtypes.add.xml,/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/demand_pw_metering.rou.xml,/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/demand_lw_metering.rou.xml"/>
-        <additional-files value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/../../simulation_models/scenario_2_model/AdditionalFiles.xml"/>
+        <route-files value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/../../demand_model_data/researched_data/vehicle_type_distribution/vtypes.add.xml,/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/demand_pw_metering.rou.xml,/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/demand_lw_metering.rou.xml"/>
+        <additional-files value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/AdditionalFiles.xml"/>
     </input>
 
     <output>
-        <output-prefix value="s2_none_42_"/>
+        <output-prefix value="s2_none_"/>
         <summary-output value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_models/scenario_2_model/../../simulation_output/scenario_2/summary.xml"/>
         <tripinfo-output value="/Users/timonmerz/Desktop/ETH/Master/1_HS2026/Microscopic_Modelling/Microscopic_Modelling_HS26_TMerz_MStrauch/simulation_output/scenario_2/tripinfo.xml"/>
         <tripinfo-output.write-unfinished value="true"/>
@@ -34,7 +34,7 @@
     </report>
 
     <traci_server>
-        <remote-port value="60411"/>
+        <remote-port value="62790"/>
     </traci_server>
 
     <random_number>

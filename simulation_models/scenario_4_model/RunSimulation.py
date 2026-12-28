@@ -69,7 +69,7 @@ def main():
     p.add_argument("--seed", default="42")
     a = p.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    tag = f"s4_{a.mode}_{a.seed}_"
+    tag = f"s4_{a.mode}_"
 
     traci.start(
         [
@@ -87,7 +87,7 @@ def main():
             "--statistic-output",
             str((OUT / "statistics.xml").resolve()),
             "--duration-log.statistics",
-            "true"
+            "true",
         ]
     )
     dt = traci.simulation.getDeltaT()
