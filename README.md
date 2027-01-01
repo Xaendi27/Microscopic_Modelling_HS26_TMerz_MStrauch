@@ -4,7 +4,7 @@ Project for the course *Microscopic Modelling and Simulation of Traffic Operatio
 
 ## Introduction
 
-Congestion occurs frequently at the on- and off-ramps of the A13 highway in Landquart and spills back onto the highway which in turn causes traffic to deviate from the highway and congest de infrastructure of the villages. Using a microscopic traffic simulation in SUMO, this project examines whether operational traffic management measures can improve the situation during the evening peak (16:00-19:00).
+Congestion occurs frequently at the on- and off-ramps of the A13 highway in Landquart and spills back onto the highway which in turn causes traffic to deviate from the highway and congest the infrastructure of the villages. Using a microscopic traffic simulation in SUMO, this project examines whether operational traffic management measures can improve the situation during the evening peak (16:00-19:00).
 
 ## Scenarios
 
@@ -37,29 +37,37 @@ project-root/
 │   ├── scenario_1_model_base/
 │   │   ├── Configuration.sumocfg
 │   │   ├── Network.net.xml
-│   │   ├── Demand.xml
+│   │   ├── Demand.xml                  #split up between LW (heavy traffic) and PW (passenger traffic)
 │   │   ├── RunSimulation.py
 │   │   └── AdditionalFiles.xml
 │   ├── scenario_2_model/
 │   │   ├── Configuration.sumocfg
 │   │   ├── Network.net.xml
-│   │   ├── Demand.xml
+│   │   ├── Demand.xml                  #split up between LW (heavy traffic) and PW (passenger traffic)
 │   │   ├── RunSimulation.py
 │   │   └── AdditionalFiles.xml
 │   ├── scenario_3_model/
 │   │   ├── Configuration.sumocfg
 │   │   ├── Network.net.xml
-│   │   ├── Demand.xml
+│   │   ├── Demand.xml                  #split up between LW (heavy traffic) and PW (passenger traffic)
 │   │   ├── RunSimulation.py
 │   │   └── AdditionalFiles.xml
-│   └── scenario_4_model/
-│       ├── Configuration.sumocfg
-│       ├── Network.net.xml
-│       ├── Demand.xml
-│       ├── RunSimulation.py
-│       └── AdditionalFiles.xml
-├── simulation_output/
+│   ├── scenario_4_model/
+│   │   ├── Configuration.sumocfg
+│   │   ├── Network.net.xml
+│   │   ├── Demand.xml                  #split up between LW (heavy traffic) and PW (passenger traffic)
+│   │   ├── RunSimulation.py
+│   │   └── AdditionalFiles.xml
+│   └── RunAllSimulations.py
+├── simulation_output/                  #for describtion of the outputs see Section Outputs
+│   ├── scenario_1/
+│   ├── scenario_2/
+│   ├── scenario_3/
+│   └── scenario_4/
 └── simulation_analysis/
+    └── scenario_analysis.ipynb
+
+**Note on the demand files:** The files in `demand_model_data/researched_data/` contain the general demand data. Each scenario has its own `Demand.xml` because the routes have to match the changes made to its network.
 ```
 
 ## Running the simulations
