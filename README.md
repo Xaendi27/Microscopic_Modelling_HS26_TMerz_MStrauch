@@ -95,7 +95,7 @@ Each scenario simulates 11,700 s (three hours plus 15 minutes run-out) with a ti
 
 ## Outputs
 
-The results are written to `simulation_output/scenario_<n>/`. The file names start with a prefix that identifies the run, for example `s1_` or `s2_onoff_42_`.
+The results are written to `simulation_output/scenario_<n>/`. The file names start with a prefix that identifies the run, for example `s1_` or `s2_onoff_`.
 
 | File | Content |
 |---|---|
